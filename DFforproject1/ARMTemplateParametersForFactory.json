@@ -1,0 +1,36 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "DFforproject1"
+		},
+		"ls_database_password": {
+			"value": ""
+		},
+		"ls_datalake_accountKey": {
+			"value": ""
+		},
+		"ls_database_properties_typeProperties_server": {
+			"value": "dfsqldatabase.database.windows.net"
+		},
+		"ls_database_properties_typeProperties_database": {
+			"value": "DFprodb"
+		},
+		"ls_database_properties_typeProperties_userName": {
+			"value": "tamildb"
+		},
+		"ls_datalake_properties_typeProperties_url": {
+			"value": "https://dfprojectstor.dfs.core.windows.net/"
+		},
+		"ls_restAPI_properties_typeProperties_url": {
+			"value": "https://pokeapi.co/api/v2/pokemon"
+		},
+		"schedule_properties_Scheduled_parameters_schema": {
+			"value": "source"
+		},
+		"schedule_properties_Scheduled_parameters_table": {
+			"value": "orders"
+		}
+	}
+}
