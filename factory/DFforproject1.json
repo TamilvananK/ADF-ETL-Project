@@ -1,0 +1,9 @@
+{
+	"name": "DFforproject1",
+	"location": "southindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "6d95f472-8933-464e-9901-1f382017ec79",
+		"tenantId": "aa244c09-b005-4b02-8ef0-095b6dde8404"
+	}
+}
